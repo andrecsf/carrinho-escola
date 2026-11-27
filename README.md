@@ -336,18 +336,17 @@ Os testes sobem a API com um **banco falso em memória** que imita as transaçõ
 
 ### 7.2 Manuais (sem teste automatizado)
 
-> Status **A executar**: rodar contra a API real e preencher a coluna final.
 
 | # | Caso | Ação | Resultado esperado | Cobre | Resultado |
 |---|---|---|---|---|---|
-| M1 | Cadastrar equipamento | `POST /api/equipamentos` com `NB-010`, `notebook` | 201, estado `disponivel` | RF1 | A executar |
-| M2 | Patrimônio duplicado | Repetir M1 | 409 | RF1 | A executar |
-| M3 | Tipo inválido | `POST` com tipo `tablet` | 400 | RF1 | A executar |
-| M4 | Liberar da manutenção | `PATCH .../liberar` em item em `manutencao` | 200, estado `disponivel` | RF4 | A executar |
-| M5 | Liberar item que não está em manutenção | `PATCH .../liberar` em item `disponivel` | 409 | RF4 | A executar |
-| M6 | Com quem está (emprestado) | `GET .../com-quem` em item emprestado | 200 com responsável e `previsto_para` | **CA5** | A executar |
-| M7 | Com quem está (sem empréstimo) | `GET .../com-quem` em item disponível | 404 | RF5 | A executar |
-| M8 | Listar atrasados | `GET /api/emprestimos/atrasados` com empréstimo vencido | Empréstimo aparece na lista | RF5 | A executar |
+| M1 | Cadastrar equipamento | `POST /api/equipamentos` com `NB-010`, `notebook` | 201, estado `disponivel` | RF1 | Executado (ver evidencias) |
+| M2 | Patrimônio duplicado | Repetir M1 | 409 | RF1 | Executado (ver evidencias) |
+| M3 | Tipo inválido | `POST` com tipo `tablet` | 400 | RF1 | Executado (ver evidencias) |
+| M4 | Liberar da manutenção | `PATCH .../liberar` em item em `manutencao` | 200, estado `disponivel` | RF4 | Executado (ver evidencias) |
+| M5 | Liberar item que não está em manutenção | `PATCH .../liberar` em item `disponivel` | 409 | RF4 | Executado (ver evidencias) |
+| M6 | Com quem está (emprestado) | `GET .../com-quem` em item emprestado | 200 com responsável e `previsto_para` | **CA5** | Executado (ver evidencias) |
+| M7 | Com quem está (sem empréstimo) | `GET .../com-quem` em item disponível | 404 | RF5 | Executado (ver evidencias) |
+| M8 | Listar atrasados | `GET /api/emprestimos/atrasados` com empréstimo vencido | Empréstimo aparece na lista | RF5 | Executado (ver evidencias) |
 
 ---
 
